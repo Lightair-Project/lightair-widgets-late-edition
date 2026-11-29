@@ -1,0 +1,53 @@
+{
+ "id": "io.github.lightair-project.late-edition",
+ "name": "Late Edition",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A broadsheet widget pack for podcasts, talk shows and commentary: stop-press alerts, chat, recent dispatches, a !q question queue, a goal bar, a masthead with LIVE ribbon, guest lower thirds, a topic bar and featured letters to the editor.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/events"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/questions"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/masthead"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/lower-third"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/topic"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/letter"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "ribbonText": {
+  "type": "text",
+  "label": "Ribbon label",
+  "value": "Stop press",
+  "group": "Alerts"
+ },
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 7,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Headline",
+  "value": "{name} joins the readership",
+  "group": "Follows"
+ },
+ "followLabel": {
+  "type": "text",
+  "label": "Kind label",
+  "value": "Follow",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Headline",
+  "value": "{name} signs on for {months}",
+  "group": "Subscriptions"
+ },
+ "subLabel": {
+  "type": "text",
+  "label": "Kind label",
+  "value": "Subscription",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Headline",
+  "value": "{name} files {amount} by wire",
+  "group": "Donations"
+ },
+ "paidLabel": {
+  "type": "text",
+  "label": "Kind label",
+  "value": "Donation",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Headline",
+  "value": "{name} sends {amount} by courier",
+  "group": "Cheers"
+ },
+ "cheerLabel": {
+  "type": "text",
+  "label": "Kind label",
+  "value": "Cheer",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Headline",
+  "value": "{name} arrives with a crew of {viewers}",
+  "group": "Raids"
+ },
+ "raidLabel": {
+  "type": "text",
+  "label": "Kind label",
+  "value": "Raid",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Headline",
+  "value": "{name} files a desk request: {headline}",
+  "group": "Redeems"
+ },
+ "redeemLabel": {
+  "type": "text",
+  "label": "Kind label",
+  "value": "Redeem",
+  "group": "Redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Redeems"
+ },
+ "paper": {
+  "type": "dropdown",
+  "label": "Paper tone",
+  "value": "Newsprint",
+  "options": {
+   "Newsprint": "Newsprint",
+   "Cream": "Cream",
+   "Grey": "Grey"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ribbon colour",
+  "value": "#C8261E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

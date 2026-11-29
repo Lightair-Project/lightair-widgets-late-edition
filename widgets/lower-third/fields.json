@@ -1,0 +1,86 @@
+{
+ "kicker": {
+  "type": "text",
+  "label": "Kicker",
+  "value": "Tonight's guest",
+  "group": "Lower third"
+ },
+ "name": {
+  "type": "text",
+  "label": "Guest name",
+  "value": "Juniper Vale",
+  "group": "Lower third"
+ },
+ "title": {
+  "type": "text",
+  "label": "Title / credit",
+  "value": "Editor at large, The Quarterly Lamp",
+  "group": "Lower third"
+ },
+ "show": {
+  "type": "button",
+  "label": "Show",
+  "value": "",
+  "group": "Lower third"
+ },
+ "hide": {
+  "type": "button",
+  "label": "Hide",
+  "value": "",
+  "group": "Lower third"
+ },
+ "autoHide": {
+  "type": "number",
+  "label": "Hide after (seconds; 0 stays)",
+  "value": 8,
+  "min": 0,
+  "group": "Lower third"
+ },
+ "showOnLoad": {
+  "type": "checkbox",
+  "label": "Show when it comes on air",
+  "value": true,
+  "group": "Lower third"
+ },
+ "paper": {
+  "type": "dropdown",
+  "label": "Paper tone",
+  "value": "Newsprint",
+  "options": {
+   "Newsprint": "Newsprint",
+   "Cream": "Cream",
+   "Grey": "Grey"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ribbon colour",
+  "value": "#C8261E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "label": {
+  "type": "text",
+  "label": "Ribbon label",
+  "value": "Topic",
+  "group": "Topic"
+ },
+ "topic": {
+  "type": "text",
+  "label": "Current topic",
+  "value": "Should the build be fast, or right?",
+  "group": "Topic"
+ },
+ "rundown": {
+  "type": "textfield",
+  "label": "Topic rundown (optional, one per line)",
+  "value": "",
+  "group": "Rundown"
+ },
+ "prev": {
+  "type": "button",
+  "label": "Previous topic",
+  "value": "",
+  "group": "Rundown"
+ },
+ "next": {
+  "type": "button",
+  "label": "Next topic",
+  "value": "",
+  "group": "Rundown"
+ },
+ "paper": {
+  "type": "dropdown",
+  "label": "Paper tone",
+  "value": "Newsprint",
+  "options": {
+   "Newsprint": "Newsprint",
+   "Cream": "Cream",
+   "Grey": "Grey"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ribbon colour",
+  "value": "#C8261E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

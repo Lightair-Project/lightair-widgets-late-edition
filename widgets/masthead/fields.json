@@ -1,0 +1,67 @@
+{
+ "mastheadName": {
+  "type": "text",
+  "label": "Masthead name",
+  "value": "The Late Edition",
+  "group": "Masthead"
+ },
+ "editionLine": {
+  "type": "text",
+  "label": "Edition line",
+  "value": "Live edition · Friday 28 November · No. 214",
+  "group": "Masthead"
+ },
+ "showLive": {
+  "type": "checkbox",
+  "label": "Show LIVE ribbon",
+  "value": true,
+  "group": "Masthead"
+ },
+ "liveLabel": {
+  "type": "text",
+  "label": "Ribbon text",
+  "value": "Live",
+  "group": "Masthead"
+ },
+ "paper": {
+  "type": "dropdown",
+  "label": "Paper tone",
+  "value": "Newsprint",
+  "options": {
+   "Newsprint": "Newsprint",
+   "Cream": "Cream",
+   "Grey": "Grey"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ribbon colour",
+  "value": "#C8261E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "heading": {
+  "type": "text",
+  "label": "Heading",
+  "value": "Letters to the Editor",
+  "group": "Featured letter"
+ },
+ "label": {
+  "type": "text",
+  "label": "Kicker",
+  "value": "Featured",
+  "group": "Featured letter"
+ },
+ "signOff": {
+  "type": "text",
+  "label": "Sign-off",
+  "value": "Yours,",
+  "group": "Featured letter"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Hide after (seconds, 0: stays)",
+  "value": 20,
+  "min": 0,
+  "max": 600,
+  "group": "Featured letter"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Platform icon",
+  "value": false,
+  "group": "Featured letter"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Clear",
+  "value": "",
+  "group": "Featured letter"
+ },
+ "paper": {
+  "type": "dropdown",
+  "label": "Paper tone",
+  "value": "Newsprint",
+  "options": {
+   "Newsprint": "Newsprint",
+   "Cream": "Cream",
+   "Grey": "Grey"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ribbon colour",
+  "value": "#C8261E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

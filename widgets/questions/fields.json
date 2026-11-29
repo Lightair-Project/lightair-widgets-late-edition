@@ -1,0 +1,126 @@
+{
+ "kicker": {
+  "type": "text",
+  "label": "Kicker",
+  "value": "From the floor",
+  "group": "Questions"
+ },
+ "title": {
+  "type": "text",
+  "label": "Heading",
+  "value": "Questions",
+  "group": "Questions"
+ },
+ "command": {
+  "type": "text",
+  "label": "Chat command",
+  "value": "!q",
+  "group": "Questions"
+ },
+ "whoCanAsk": {
+  "type": "dropdown",
+  "label": "Who can ask",
+  "value": "all",
+  "options": {
+   "all": "Everyone",
+   "subs": "Subscribers, VIPs & mods",
+   "mods": "Moderators & host"
+  },
+  "group": "Questions"
+ },
+ "next": {
+  "type": "button",
+  "label": "Next question",
+  "value": "",
+  "group": "Questions"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Clear queue",
+  "value": "",
+  "group": "Questions"
+ },
+ "nowLabel": {
+  "type": "text",
+  "label": "Current label",
+  "value": "Now",
+  "group": "Labels"
+ },
+ "askedByLabel": {
+  "type": "text",
+  "label": "Asked by",
+  "value": "asked by",
+  "group": "Labels"
+ },
+ "nextLabel": {
+  "type": "text",
+  "label": "Next label",
+  "value": "Next",
+  "group": "Labels"
+ },
+ "thenLabel": {
+  "type": "text",
+  "label": "Later label",
+  "value": "Then",
+  "group": "Labels"
+ },
+ "promptLabel": {
+  "type": "text",
+  "label": "Footer prompt",
+  "value": "to ask",
+  "group": "Labels"
+ },
+ "waitingLabel": {
+  "type": "text",
+  "label": "Waiting word",
+  "value": "waiting",
+  "group": "Labels"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Empty message",
+  "value": "Type !q followed by your question in chat.",
+  "group": "Labels"
+ },
+ "paper": {
+  "type": "dropdown",
+  "label": "Paper tone",
+  "value": "Newsprint",
+  "options": {
+   "Newsprint": "Newsprint",
+   "Cream": "Cream",
+   "Grey": "Grey"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ribbon colour",
+  "value": "#C8261E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
